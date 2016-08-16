@@ -3,6 +3,7 @@ In this tutorial, we will install all of the needed requirements for our "standa
 1) Install Nginx<br>
 2) Install Django<br>
 3) Install uWsgi<br>
+4) Install mySQL<br>
 4) Install virtualenv<br>
 5) Create an virtual environment for the project<br>
 6) Install requirements in the virtualenv<br>
