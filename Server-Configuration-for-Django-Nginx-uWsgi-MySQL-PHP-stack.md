@@ -196,7 +196,7 @@ Restart php-fpm:
 
 `sudo service php5-fpm restart`
 
-**Step X: Install Virtualenv**
+**Step X: Install Virtualenv**<br>
 Enter the following commands:<br> 
 `$ sudo apt-get install python-virtualenv`<br>
 `$cd`<br>
@@ -206,6 +206,4 @@ Enter the following commands:<br>
 `$ source bin/activate`<br>
 
 
-`$ tar xvfz virtualenv-X.X.tar.gz`
-`$ cd virtualenv-X.X`
-`$ [sudo] python setup.py install`
+`
