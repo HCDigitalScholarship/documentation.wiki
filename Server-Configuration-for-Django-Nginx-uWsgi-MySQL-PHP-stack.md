@@ -30,7 +30,7 @@ Common command line commands:
 Since this is our first interaction with the apt packaging system in this session, we should update our local package index before we begin so that we are using the most up-to-date information. Afterwards, we will install nginx:
 
 `$ sudo apt-get update`<br>
-`$ sudo apt-get install nginx'<br>
+`$ sudo apt-get install nginx`<br>
 
 You will probably be prompted for your user's password. Enter it to confirm that you wish to complete the installation. The appropriate software will be downloaded to your server and then automatically installed.
 
