@@ -204,7 +204,8 @@ Enter the following commands:<br>
 `$ cd /usr/local/lib/python-virtualenv`<br>
 `$ sudo virtualenv <project name>`<br>
 `$ cd <project name>`<br>
+Now you can activate your virtual environment.
 `$ source bin/activate`<br>
-
+Note how the command line has changed to show that you are running in a virtual environment.  (bridge)ajanco@bridge:/usr/local/lib/python-virtualenv/bridge$
 
 `
