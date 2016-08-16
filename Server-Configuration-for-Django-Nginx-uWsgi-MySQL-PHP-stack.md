@@ -46,7 +46,7 @@ Open up the default virtual host file.
 Select all and delete (actually move to buffer)
 `:%d`<br>
 
-Copy this [file ](Documentation/QI).  Then press `i` and paste (command-v).  
+Copy this [file ](https://github.com/HCDigitalScholarship/Documentation/blob/master/QI).  Then press `i` and paste (command-v).  
 
 This is the configuration file for a project called QI.  You'll need to go through the file and change QI to your project name throughout the file. 
 
