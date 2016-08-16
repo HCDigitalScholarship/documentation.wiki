@@ -2,7 +2,8 @@ In this tutorial, we will install all of the needed requirements for our "standa
 
 Connect to the virtual machine:
 `$ ssh yourusername@virtualmachinename`
-
+If you do not have a username on the server, one can be created by the DS librarians using `$ adduser <username>`
+And `$ sudo usermod -a -G sudo <username>`
 
 Step 1: 
 
