@@ -4,7 +4,7 @@ In this tutorial, we will install all of the needed requirements for a Django-Ng
 2) Install Django<br>
 3) Install uWsgi<br>
 4) Install mySQL<br>
-5) In
+5) Install PHP <br>
 5) Install virtualenv<br>
 6) Create an virtual environment for the project<br>
 7) Install requirements in the virtualenv<br>
@@ -24,12 +24,12 @@ Common command line commands:
 > vi = open and view a file (within vi use i to change text, esc, then :w to save changes.  Use :q to quit)<br>
  
 
-Step 1: 
+**Step 1:Install Nginx** 
 
 `$ Hi there, this is some code():`
 
 
-Step 4: Install MySQL ([source](https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-ubuntu))<br>
+**Step 4: Install MySQL ([source](https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-ubuntu))**<br>
 
 MySQL is a powerful database management system used for organizing and retrieving data
 
@@ -89,7 +89,7 @@ Reload privilege tables now? [Y/n] y
 Cleaning up...
 Once you're done with that you can finish up by installing PHP.
 
-Step 3: Install PHP
+**Step 5: Install PHP**
 PHP is an open source web scripting language that is widely use to build dynamic webpages.
 
 To install PHP, open terminal and type in this command.
@@ -104,9 +104,8 @@ It may also be useful to add php to the directory index, to serve the relevant p
 
 Add index.php to the beginning of index files. The page should now look like this:
 
-`<IfModule mod_dir.c>
+<IfModule mod_dir.c>
 
           DirectoryIndex index.php index.html index.cgi index.pl index.php index.xhtml index.htm
 
-</IfModule>`
-
+</IfModule>
