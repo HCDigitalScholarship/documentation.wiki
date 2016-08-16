@@ -150,9 +150,16 @@ Restart php-fpm:
 
 `sudo service php5-fpm restart`
 
-**Step X: Install uWsgi**
-Enter the following commands: 
-`$ curl -O https://pypi.python.org/packages/source/v/virtualenv/virtualenv-X.X.tar.gz`
+**Step X: Install Virtualenv**
+Enter the following commands:<br> 
+`$ sudo apt-get install python-virtualenv`<br>
+`$cd`<br>
+`$mkdir virtualenv`<br>
+`$virtualenv <project name>`<br>
+`$cd <project name>`<br>
+`$ source bin/activate`<br>
+
+
 `$ tar xvfz virtualenv-X.X.tar.gz`
 `$ cd virtualenv-X.X`
 `$ [sudo] python setup.py install`
