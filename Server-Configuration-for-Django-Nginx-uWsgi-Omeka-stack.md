@@ -6,13 +6,13 @@ If you do not have a username on the server, one can be created by the DS librar
 And `$ sudo usermod -a -G sudo <username>` Use control + D to disconnect SSH. 
 
 Common command line commands: 
-> ls = list 
-> pwd = show current location
-> cd = change directory 
-> mv = move a file
-> adduser = add a new user, adduser newname
-> passwd = change password
-> vi = open and view a file (within vi use i to change text, esc, then :w to save changes.  Use :q to quit)
+> ls = list<br> 
+> pwd = show current location<br>
+> cd = change directory <br>
+> mv = move a file<br>
+> adduser = add a new user, adduser newname<br>
+> passwd = change password<br>
+> vi = open and view a file (within vi use i to change text, esc, then :w to save changes.  Use :q to quit)<br>
  
 
 Step 1: 
