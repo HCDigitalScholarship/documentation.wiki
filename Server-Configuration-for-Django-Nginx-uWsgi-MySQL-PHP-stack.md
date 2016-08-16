@@ -148,4 +148,11 @@ Save and Exit.
 
 Restart php-fpm:
 
-sudo service php5-fpm restart
+`sudo service php5-fpm restart`
+
+**Step X: Install uWsgi**
+Enter the following commands: 
+`$ curl -O https://pypi.python.org/packages/source/v/virtualenv/virtualenv-X.X.tar.gz`
+`$ tar xvfz virtualenv-X.X.tar.gz`
+`$ cd virtualenv-X.X`
+`$ [sudo] python setup.py install`
