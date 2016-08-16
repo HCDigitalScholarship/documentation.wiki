@@ -12,11 +12,12 @@ In this tutorial, we will install all of the needed requirements for a Django-Ng
 Connect to the virtual machine:
 `$ ssh yourusername@virtualmachinename`
 If you do not have a username on the server, one can be created by the DS librarians using `$ adduser <username>`
-And `$ sudo usermod -a -G sudo <username>` Use control + D to disconnect SSH. 
+And `$ sudo usermod -a -G sudo <username>` Use control + D to disconnect from SSH and return to your local machine. 
 
 Common command line commands: 
 > ls = list<br> 
 > pwd = show current location<br>
+> locate = show the location of a file or directory<br>
 > cd = change directory <br>
 > mv = move a file<br>
 > adduser = add a new user, adduser newname<br>
@@ -24,10 +25,20 @@ Common command line commands:
 > vi = open and view a file (within vi use i to change text, esc, then :w to save changes.  Use :q to quit)<br>
  
 
-**Step 1:Install Nginx** 
+**Step 1:Install Nginx**([source ](https://www.digitalocean.com/community/tutorials/how-to-install-nginx-on-ubuntu-14-04-lts)) 
 
-`$ Hi there, this is some code():`
+Since this is our first interaction with the apt packaging system in this session, we should update our local package index before we begin so that we are using the most up-to-date information. Afterwards, we will install nginx:
 
+`$ sudo apt-get update`<br>
+`$ sudo apt-get install nginx'<br>
+
+You will probably be prompted for your user's password. Enter it to confirm that you wish to complete the installation. The appropriate software will be downloaded to your server and then automatically installed.
+
+To stop and then start the service again, type:
+
+`$ sudo service nginx restart`<br>
+
+HERE is where I will discuss Nginx settings--
 
 **Step 4: Install MySQL ([source](https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-ubuntu))**<br>
 
