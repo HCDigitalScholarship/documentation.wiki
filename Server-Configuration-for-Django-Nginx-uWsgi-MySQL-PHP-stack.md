@@ -208,4 +208,7 @@ Now you can activate your virtual environment.
 `$ source bin/activate`<br>
 Note how the command line has changed to show that you are running in a virtual environment.  (bridge)ajanco@bridge:/usr/local/lib/python-virtualenv/bridge$
 
+**Step X: Install Git**<br>
+
+`$ sudo apt-get install git`<br>
 `
