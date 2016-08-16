@@ -219,3 +219,6 @@ Enter your username and password from git.
 
 **Step X: Install Project Requirements**<br>
 `$ sudo pip install -r requirements.txt`<br>
+
+**Step X: Install uWsgi**<br>
+`$ pip install uwsgi`<br>
