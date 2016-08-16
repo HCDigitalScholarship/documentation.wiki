@@ -9,6 +9,7 @@ In this tutorial, we will install all of the needed requirements for a Django-Ng
 7) Install virtualenv<br>
 8) Create an virtual environment for the project<br>
 9) Install requirements in the virtualenv<br>
+10) Step X: Install Git and Clone Your Project<br>
 
 Connect to the virtual machine:
 `$ ssh yourusername@virtualmachinename`
