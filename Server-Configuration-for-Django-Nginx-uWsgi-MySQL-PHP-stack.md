@@ -202,7 +202,7 @@ Enter the following commands:<br>
 `$ cd`<br>
 `$ mkdir /usr/local/lib/python-virtualenv`<br>
 `$ cd /usr/local/lib/python-virtualenv`<br>
-`$ virtualenv <project name>`<br>
+`$ sudo virtualenv <project name>`<br>
 `$ cd <project name>`<br>
 `$ source bin/activate`<br>
 
