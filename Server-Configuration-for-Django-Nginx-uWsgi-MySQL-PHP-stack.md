@@ -1,13 +1,14 @@
 In this tutorial, we will install all of the needed requirements for a Django-Nginx-uWsgi-MySQL-PHP stack.  This will all take place on a virtual machine created for us by IITS.  They can be contacted at [Prodesk](mailto:prodesk@haverford.edu). In this tutorial we will: 
 <br>
 1) Install Nginx<br>
-2) Install Django<br>
-3) Install uWsgi<br>
-4) Install mySQL<br>
-5) Install PHP <br>
-5) Install virtualenv<br>
-6) Create an virtual environment for the project<br>
-7) Install requirements in the virtualenv<br>
+2) Install mySQL<br>
+3) Install PHP <br>
+4) Install uWsgi<br>
+5) Install Django<br>
+6) Install PHP <br>
+7) Install virtualenv<br>
+8) Create an virtual environment for the project<br>
+9) Install requirements in the virtualenv<br>
 
 Connect to the virtual machine:
 `$ ssh yourusername@virtualmachinename`
@@ -34,11 +35,12 @@ Since this is our first interaction with the apt packaging system in this sessio
 
 You will probably be prompted for your user's password. Enter it to confirm that you wish to complete the installation. The appropriate software will be downloaded to your server and then automatically installed.
 
-To stop and then start the service again, type:
+At this point, try visiting the IP or domain of your project.  You should see the Nginx welcome screen.  Congratulations!
 
-`$ sudo service nginx restart`<br>
 
 HERE is where I will discuss Nginx settings--
+`$ sudo service nginx restart`<br>
+
 
 **Step 4: Install MySQL ([source](https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-ubuntu))**<br>
 
