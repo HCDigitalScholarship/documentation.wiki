@@ -4,9 +4,10 @@ In this tutorial, we will install all of the needed requirements for a Django-Ng
 2) Install Django<br>
 3) Install uWsgi<br>
 4) Install mySQL<br>
-4) Install virtualenv<br>
-5) Create an virtual environment for the project<br>
-6) Install requirements in the virtualenv<br>
+5) In
+5) Install virtualenv<br>
+6) Create an virtual environment for the project<br>
+7) Install requirements in the virtualenv<br>
 
 Connect to the virtual machine:
 `$ ssh yourusername@virtualmachinename`
@@ -87,3 +88,25 @@ Reload privilege tables now? [Y/n] y
 
 Cleaning up...
 Once you're done with that you can finish up by installing PHP.
+
+Step 3: Install PHP
+PHP is an open source web scripting language that is widely use to build dynamic webpages.
+
+To install PHP, open terminal and type in this command.
+
+`sudo apt-get install php5 libapache2-mod-php5 php5-mcrypt`<br>
+
+After you answer yes to the prompt twice, PHP will install itself.
+
+It may also be useful to add php to the directory index, to serve the relevant php index files:
+
+`sudo nano /etc/apache2/mods-enabled/dir.conf`<br>
+
+Add index.php to the beginning of index files. The page should now look like this:
+
+`<IfModule mod_dir.c>
+
+          DirectoryIndex index.php index.html index.cgi index.pl index.php index.xhtml index.htm
+
+</IfModule>`
+
