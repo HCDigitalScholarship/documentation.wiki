@@ -1,4 +1,11 @@
-In this tutorial, we will install all of the needed requirements for our "standard" Django-Nginx-uWsgi-Omeka stack.  This will all take place on a virtual machine created for us by IITS.  They can be contacted via [Prodesk](mailto:prodesk@haverford.edu). 
+In this tutorial, we will install all of the needed requirements for our "standard" Django-Nginx-uWsgi-Omeka stack.  This will all take place on a virtual machine created for us by IITS.  They can be contacted at [Prodesk](mailto:prodesk@haverford.edu). In this tutorial we will: 
+<br>
+1) Install Nginx
+2) Install Django
+3) Install uWsgi
+4) Install virtualenv
+5) Create an virtual environment for the project
+6) Install requirements in the virtualenv
 
 Connect to the virtual machine:
 `$ ssh yourusername@virtualmachinename`
