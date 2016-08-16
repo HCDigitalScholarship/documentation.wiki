@@ -62,12 +62,10 @@ Copy this [file ](https://github.com/HCDigitalScholarship/Documentation/blob/mas
     }
 
 
-# Mediawiki Config
     location /transcriber {
         try_files $uri /transcriber/index.php?$args;
         }
 
-#Omeka config
     location /qi/admin {
         try_files $uri /qi/admin/index.php?$args;
         }
@@ -84,9 +82,6 @@ Copy this [file ](https://github.com/HCDigitalScholarship/Documentation/blob/mas
         include /srv/QI/uwsgi_params;
         uwsgi_pass unix:/run/uwsgi/app/QI/QI.socket;
     }
-
-# php-fpm config
-# Edit /etc/php5/fpm/php.ini and set cgi.fix_pathinfo = 0
 
     location ~ \.php$ {
         fastcgi_split_path_info ^(.+\.php)(/.+)$;
