@@ -208,7 +208,10 @@ Now you can activate your virtual environment.
 `$ source bin/activate`<br>
 Note how the command line has changed to show that you are running in a virtual environment.  (bridge)ajanco@bridge:/usr/local/lib/python-virtualenv/bridge$
 
-**Step X: Install Git**<br>
+**Step X: Install Git and Clone Your Project**<br>
 
 `$ sudo apt-get install git`<br>
-`
+`$ cd /usr/local/lib/python-virtualenv`<br>
+[Add intro to Github, how to find clone address]
+`$ sudo git clone https://github.com/HCDigitalScholarship/project_name.git`<br>
+Enter your username and password from git. 
