@@ -216,3 +216,6 @@ Note how the command line has changed to show that you are running in a virtual 
 [Add intro to Github, how to find clone address]
 `$ sudo git clone https://github.com/HCDigitalScholarship/project_name.git`<br>
 Enter your username and password from git. 
+
+**Step X: Install Project Requirements**<br>
+`$ sudo pip install -r requirements.txt`<br>
