@@ -38,8 +38,24 @@ You will probably be prompted for your user's password. Enter it to confirm that
 At this point, try visiting the IP or domain of your project.  You should see the Nginx welcome screen.  Congratulations!
 
 
-HERE is where I will discuss Nginx settings--
-`$ sudo service nginx restart`<br>
+_**Configure nginx**_
+Open up the default virtual host file.
+
+`$ sudo vi /etc/nginx/sites-available/default`<br>
+
+Select all and delete (actually move to buffer)
+`:%d`<br>
+
+Copy this file.  Then press `i` and paste (command-v).  
+
+This is the configuration file for a project called QI.  You'll need to go through the file and change QI to your project name throughout the file. 
+
+Now restart Nginx with the new settings:
+`$ sudo service nginx restart`
+
+Pay attention to the status message on the right [Ok] is great, [fail] means that the settings are yet correct.  You can check the error logs by typing: 
+`$ tail 
+
 
 
 **Step 4: Install MySQL ([source](https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-ubuntu))**<br>
@@ -48,7 +64,8 @@ MySQL is a powerful database management system used for organizing and retrievin
 
 To install MySQL, open terminal and type in these commands:
 
-`sudo apt-get install mysql-server libapache2-mod-auth-mysql php5-mysql`<br>
+`sudo apt-get install mysql-server php5-mysql`<br>
+
 During the installation, MySQL will ask you to set a root password. If you miss the chance to set the password while the program is installing, it is very easy to set the password later from within the MySQL shell.
 
 Once you have installed MySQL, we should activate it with this command:
@@ -103,22 +120,32 @@ Cleaning up...
 Once you're done with that you can finish up by installing PHP.
 
 **Step 5: Install PHP**
-PHP is an open source web scripting language that is widely use to build dynamic webpages.
+PHP is an open source web scripting language that is widely use to build dynamic webpages.  You only need to install PHP if you're using Omeka, Drupal or another PHP-bases content management system. Otherwise, there's no need and you can skip to the next step. 
 
 To install PHP, open terminal and type in this command.
 
-`sudo apt-get install php5 libapache2-mod-php5 php5-mcrypt`<br>
+`$ sudo apt-get install php5-fpm`<br>
 
-After you answer yes to the prompt twice, PHP will install itself.
+Next, we need to make one small change in the php configuration. Open up php.ini:
 
-It may also be useful to add php to the directory index, to serve the relevant php index files:
+`$ sudo nano /etc/php5/fpm/php.ini`<br>
 
-`sudo nano /etc/apache2/mods-enabled/dir.conf`<br>
+Find the line, cgi.fix_pathinfo=1, and change the 1 to 0.  
+ 
+`cgi.fix_pathinfo=0`<br>
 
-Add index.php to the beginning of index files. The page should now look like this:
+Now press ctrl-O to save the change and ctrl-X to exit the viewer.
 
-<IfModule mod_dir.c>
+If this number is kept as 1, the php interpreter will do its best to process the file that is as near to the requested file as possible. This is a possible security risk. If this number is set to 0, conversely, the interpreter will only process the exact file path—a much safer alternative. 
 
-          DirectoryIndex index.php index.html index.cgi index.pl index.php index.xhtml index.htm
+[This next step may be optional, it was already set when I tried it]
+We need to make another small change in the php5-fpm configuration. Open up www.conf:
+`$ sudo nano /etc/php5/fpm/pool.d/www.conf`<br>
 
-</IfModule>
+Find the line, listen = 127.0.0.1:9000, and change the 127.0.0.1:9000 to /var/run/php5-fpm.sock.
+`listen = /var/run/php5-fpm.sock`
+Save and Exit.
+
+Restart php-fpm:
+
+sudo service php5-fpm restart
