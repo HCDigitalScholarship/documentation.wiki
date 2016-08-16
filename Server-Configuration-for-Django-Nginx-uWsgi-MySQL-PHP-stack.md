@@ -28,7 +28,7 @@ Step 1:
 `$ Hi there, this is some code():`
 
 
-Step 4: Install MySQL (from [here](https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-ubuntu))<br>
+Step 4: Install MySQL ([source](https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-ubuntu))<br>
 
 MySQL is a powerful database management system used for organizing and retrieving data
 
