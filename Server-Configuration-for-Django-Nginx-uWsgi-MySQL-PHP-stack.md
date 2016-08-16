@@ -199,10 +199,11 @@ Restart php-fpm:
 **Step X: Install Virtualenv**<br>
 Enter the following commands:<br> 
 `$ sudo apt-get install python-virtualenv`<br>
-`$cd`<br>
-`$mkdir virtualenv`<br>
-`$virtualenv <project name>`<br>
-`$cd <project name>`<br>
+`$ cd`<br>
+`$ mkdir /usr/local/lib/python-virtualenv`<br>
+`$ cd /usr/local/lib/python-virtualenv`<br>
+`$ virtualenv <project name>`<br>
+`$ cd <project name>`<br>
 `$ source bin/activate`<br>
 
 
