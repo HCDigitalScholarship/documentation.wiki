@@ -1,4 +1,4 @@
-In this tutorial, we will install all of the needed requirements for our "standard" Django-Nginx-uWsgi-Omeka stack.  This will all take place on a virtual machine created for us by IITS.  They can be contacted at [Prodesk](mailto:prodesk@haverford.edu). In this tutorial we will: 
+In this tutorial, we will install all of the needed requirements for a Django-Nginx-uWsgi-MySQL-PHP stack.  This will all take place on a virtual machine created for us by IITS.  They can be contacted at [Prodesk](mailto:prodesk@haverford.edu). In this tutorial we will: 
 <br>
 1) Install Nginx<br>
 2) Install Django<br>
@@ -28,20 +28,21 @@ Step 1:
 `$ Hi there, this is some code():`
 
 
-Step 4: Install MySQL (from [here](https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-ubuntu))
+Step 4: Install MySQL (from [here](https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-ubuntu))<br>
+
 MySQL is a powerful database management system used for organizing and retrieving data
 
 To install MySQL, open terminal and type in these commands:
 
-`sudo apt-get install mysql-server libapache2-mod-auth-mysql php5-mysql`
+`sudo apt-get install mysql-server libapache2-mod-auth-mysql php5-mysql`<br>
 During the installation, MySQL will ask you to set a root password. If you miss the chance to set the password while the program is installing, it is very easy to set the password later from within the MySQL shell.
 
 Once you have installed MySQL, we should activate it with this command:
 
-`sudo mysql_install_db`
+`sudo mysql_install_db`<br>
 Finish up by running the MySQL set up script:
 
-`sudo /usr/bin/mysql_secure_installation`
+`sudo /usr/bin/mysql_secure_installation`<br>
 The prompt will ask you for your current root password.
 
 Type it in.
@@ -86,4 +87,3 @@ Reload privilege tables now? [Y/n] y
 
 Cleaning up...
 Once you're done with that you can finish up by installing PHP.
-
