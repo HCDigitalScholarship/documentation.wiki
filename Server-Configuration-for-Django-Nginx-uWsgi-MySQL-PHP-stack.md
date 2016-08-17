@@ -101,6 +101,8 @@ This is the configuration file for a project called QI.  You'll need to go throu
 Now restart Nginx with the new settings:
 `$ sudo service nginx restart`
 
+Here's something very cool.  From the commandline you can run `nginx -c /etc/nginx/nginx.conf -t` to have nginx check your configuration for errors.
+
 Pay attention to the status message on the right [Ok] is great, [fail] means that the settings are yet correct.  You can check the error logs by typing: 
 `$ tail 
 
