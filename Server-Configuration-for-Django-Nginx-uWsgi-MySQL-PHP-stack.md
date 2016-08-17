@@ -38,7 +38,7 @@ Since this is our first interaction with the apt packaging system in this sessio
 You will probably be prompted for your user's password. Enter it to confirm that you wish to complete the installation. The appropriate software will be downloaded to your server and then automatically installed.
 
 At this point, try visiting the IP or domain of your project.  You should see the Nginx welcome screen.  Congratulations!
-
+To start nginx, you can also enter `$ sudo /etc/init.d/nginx start`
 
 _**Configure nginx**_
 Open up the default virtual host file.
