@@ -1,11 +1,12 @@
 In this tutorial, we will install all of the needed requirements for a Django-Nginx-uWsgi-MySQL-PHP stack.  This will all take place on a virtual machine created for us by IITS.  They can be contacted at [Prodesk](mailto:prodesk@haverford.edu). In this tutorial we will: 
 <br>
+PART I:<br>
 1) Install Nginx<br>
 2) Install mySQL<br>
 3) Install PHP <br>
 4) Install uWsgi<br>
-5) Install Django<br>
 6) Install PHP <br>
+PART II:<br>
 7) Install virtualenv<br>
 8) Create an virtual environment for the project<br>
 9) Install requirements in the virtualenv<br>
@@ -219,6 +220,8 @@ Enter your username and password from git.
 
 **Step X: Install Project Requirements**<br>
 `$ sudo pip install -r requirements.txt`<br>
+
+**Step X: Set STATIC_ROOT and collectstatic**<br>
 
 **Step X: Install uWsgi**<br>
 `$ pip install uwsgi`<br>
