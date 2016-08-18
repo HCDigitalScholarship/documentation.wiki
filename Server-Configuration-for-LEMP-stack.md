@@ -1,4 +1,4 @@
-In this tutorial, we will install all of the needed requirements for a Django-Nginx-uWsgi-MySQL-PHP stack.  This will all take place on a virtual machine created for us by IITS.  They can be contacted at [Prodesk](mailto:prodesk@haverford.edu). In this tutorial we will: 
+In this tutorial, we will install all of the needed requirements for a LEMP stack (Linux, Nginx, MySQL, and PHP).  This will all take place on a virtual machine created for us by IITS.  They can be contacted at [Prodesk](mailto:prodesk@haverford.edu). In this tutorial we will: 
 <br>
 PART I:<br>
 1) Install Nginx<br>
