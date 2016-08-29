@@ -46,6 +46,7 @@ Note how the command line has changed to show that you are running in a virtual 
 `$ cd /usr/local/lib/python-virtualenv`<br>
 
 All of our projects live on [Github](https://github.com/HCDigitalScholarship)
+Find the project that you're working on and click on the title.  This will open the repo.  Check the name of the branch and be sure that you're in the branch that you need.  Next, click on the "Clone or download" button.  A URL will appear.  Select and copy that address.
 
 `$ sudo git clone https://github.com/HCDigitalScholarship/project_name.git`<br>
 Enter your username and password from git. 
