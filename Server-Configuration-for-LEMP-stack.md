@@ -28,8 +28,30 @@ Common commands:
 > vi = open and view a file (within vi use i to change text, esc, then :w to save changes.  Use :q to quit)<br>
 > scp = copy from one machine/server to another (ex. $ scp /source/path/image.jpg user@server:/destination/path) Note: when moving files onto a server, you'll typically need to copy to /tmp/ first then to the desired destination. 
  
+**Step 1: Install Virtualenv**<br>
+Enter the following commands:<br> 
+`$ sudo apt-get install python-virtualenv`<br>
+`$ cd`<br>
+`$ mkdir /usr/local/lib/python-virtualenv`<br>
+`$ cd /usr/local/lib/python-virtualenv`<br>
+`$ sudo virtualenv <project name>`<br>
+`$ cd <project name>`<br>
+Now you can activate your virtual environment.
+`$ source bin/activate`<br>
+Note how the command line has changed to show that you are running in a virtual environment.  (bridge)ajanco@bridge:/usr/local/lib/python-virtualenv/bridge$
 
-**Step 1:Install Nginx**([source ](https://www.digitalocean.com/community/tutorials/how-to-install-nginx-on-ubuntu-14-04-lts)) 
+**Step X: Install Git and Clone Your Project**<br>
+
+`$ sudo apt-get install git`<br>
+`$ cd /usr/local/lib/python-virtualenv`<br>
+[Add intro to Github, how to find clone address]
+`$ sudo git clone https://github.com/HCDigitalScholarship/project_name.git`<br>
+Enter your username and password from git. 
+
+**Step X: Install Project Requirements**<br>
+`$ sudo pip install -r requirements.txt`<br>
+
+**Step x:Install Nginx**([source ](https://www.digitalocean.com/community/tutorials/how-to-install-nginx-on-ubuntu-14-04-lts)) 
 
 Since this is our first interaction with the apt packaging system in this session, we should update our local package index before we begin so that we are using the most up-to-date information. Afterwards, we will install nginx:
 
@@ -201,28 +223,6 @@ Restart php-fpm:
 
 `sudo service php5-fpm restart`
 
-**Step X: Install Virtualenv**<br>
-Enter the following commands:<br> 
-`$ sudo apt-get install python-virtualenv`<br>
-`$ cd`<br>
-`$ mkdir /usr/local/lib/python-virtualenv`<br>
-`$ cd /usr/local/lib/python-virtualenv`<br>
-`$ sudo virtualenv <project name>`<br>
-`$ cd <project name>`<br>
-Now you can activate your virtual environment.
-`$ source bin/activate`<br>
-Note how the command line has changed to show that you are running in a virtual environment.  (bridge)ajanco@bridge:/usr/local/lib/python-virtualenv/bridge$
-
-**Step X: Install Git and Clone Your Project**<br>
-
-`$ sudo apt-get install git`<br>
-`$ cd /usr/local/lib/python-virtualenv`<br>
-[Add intro to Github, how to find clone address]
-`$ sudo git clone https://github.com/HCDigitalScholarship/project_name.git`<br>
-Enter your username and password from git. 
-
-**Step X: Install Project Requirements**<br>
-`$ sudo pip install -r requirements.txt`<br>
 
 **Step X: Set STATIC_ROOT and collectstatic**<br>
 
