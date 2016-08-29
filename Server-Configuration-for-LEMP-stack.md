@@ -44,7 +44,9 @@ Note how the command line has changed to show that you are running in a virtual 
 
 `$ sudo apt-get install git`<br>
 `$ cd /usr/local/lib/python-virtualenv`<br>
-[Add intro to Github, how to find clone address]
+
+All of our projects live on [Github](https://github.com/HCDigitalScholarship)
+
 `$ sudo git clone https://github.com/HCDigitalScholarship/project_name.git`<br>
 Enter your username and password from git. 
 
