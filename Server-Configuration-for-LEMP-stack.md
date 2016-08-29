@@ -52,6 +52,12 @@ Whatever you choose, git is going to create a folder here with the name of the r
 `$ sudo git clone https://github.com/HCDigitalScholarship/project_name.git`<br> The URL comes from the "Clone or download" button on Github. <br>
 Enter your username and password from git. 
 
+Common git commands:
+> `$ git checkout <branch>` changes between branches
+> `$ git freeze`
+>`$ git stash`
+[add init, push, pull and other stuff]
+
 **Step X: Install Project Requirements**<br>
 `$ sudo pip install -r requirements.txt`<br>
 
