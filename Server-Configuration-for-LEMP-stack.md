@@ -4,7 +4,7 @@ PART I:<br>
 1) Install Nginx<br>
 2) Install mySQL<br>
 3) Install PHP <br>
-4) Install uWsgi<br>
+4) Install and configure uWsgi<br>
 6) Install PHP <br>
 PART II:<br>
 7) Install virtualenv<br>
@@ -17,7 +17,7 @@ Connect to the virtual machine:
 If you do not have a username on the server, one can be created by the DS librarians using `$ adduser <username>`
 And `$ sudo usermod -a -G sudo <username>` Use control + D to disconnect from SSH and return to your local machine. 
 
-Common command line commands: 
+Common commands: 
 > ls = list<br> 
 > pwd = show current location<br>
 > locate = show the location of a file or directory<br>
@@ -26,6 +26,7 @@ Common command line commands:
 > adduser = add a new user, adduser newname<br>
 > passwd = change password<br>
 > vi = open and view a file (within vi use i to change text, esc, then :w to save changes.  Use :q to quit)<br>
+> scp = copy from one machine/server to another (ex. $ scp /source/path/image.jpg user@server:/destination/path) Note: when moving files onto a server, you'll typically need to copy to /tmp/ first then to the desired destination. 
  
 
 **Step 1:Install Nginx**([source ](https://www.digitalocean.com/community/tutorials/how-to-install-nginx-on-ubuntu-14-04-lts)) 
