@@ -38,15 +38,18 @@ Now you can activate your virtual environment.
 `$ source bin/activate`<br>
 Note how the command line has changed to show that you are running in a virtual environment.  (bridge)ajanco@bridge:/usr/local/lib/python-virtualenv/bridge$
 
-**Step X: Install Git and Clone Your Project**<br>
+**Step 2: Install Git and Clone Your Project**<br>
 
 `$ sudo apt-get install git`<br>
 `$ cd /usr/local/lib/python-virtualenv`<br>
 
-All of our projects live on [Github](https://github.com/HCDigitalScholarship)
-Find the project that you're working on and click on the title.  This will open the repo.  Check the name of the branch and be sure that you're in the branch that you need.  Next, click on the "Clone or download" button.  A URL will appear.  Select and copy that address.
-
-`$ sudo git clone https://github.com/HCDigitalScholarship/project_name.git`<br>
+All of our projects live on [Github](https://github.com/HCDigitalScholarship).<br>
+Find the project that you're working on and click on the title.  This will open the repo. <br> Check the name of the branch and be sure that you're in the branch that you need.  Next, click on the "Clone or download" button.  A URL will appear.  Select and copy that address.
+Back on the server:
+`$ cd`  go to the root directory
+`$ cd /srv/`this is the folder for data served by the server (/srv/www/, /srv/html, /var/www/ are also options).  
+Whatever you choose, git is going to create a folder here with the name of the repo and its project files.
+`$ sudo git clone https://github.com/HCDigitalScholarship/project_name.git`<br> The URL comes from the "Clone or download" button on Github. <br>
 Enter your username and password from git. 
 
 **Step X: Install Project Requirements**<br>
