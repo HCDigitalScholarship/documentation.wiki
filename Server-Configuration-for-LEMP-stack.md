@@ -15,9 +15,9 @@ PART II:<br>
 Connect to the virtual machine:
 `$ ssh yourusername@virtualmachinename`
 If you do not have a username on the server, one can be created by the DS librarians using `$ adduser <username>`
-And `$ sudo usermod -a -G sudo <username>` Use 'control + D' to disconnect from SSH and return to your local machine. 
+And `$ sudo usermod -a -G sudo <username>` Use `control + D` to disconnect from SSH and return to your local machine. 
 
-> Common commands: 
+Common commands: 
 > ls = list files in current directory<br> 
 > pwd = show current location<br>
 > locate = show the location of a file or directory<br>
