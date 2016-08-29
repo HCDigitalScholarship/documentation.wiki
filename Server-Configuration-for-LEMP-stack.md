@@ -15,18 +15,16 @@ PART II:<br>
 Connect to the virtual machine:
 `$ ssh yourusername@virtualmachinename`
 If you do not have a username on the server, one can be created by the DS librarians using `$ adduser <username>`
-And `$ sudo usermod -a -G sudo <username>` Use control + D to disconnect from SSH and return to your local machine. 
+And `$ sudo usermod -a -G sudo <username>` Use 'control + D' to disconnect from SSH and return to your local machine. 
 
 Common commands: 
-> ls = list<br> 
+> ls = list files in current directory<br> 
 > pwd = show current location<br>
 > locate = show the location of a file or directory<br>
 > cd = change directory <br>
 > mv = move a file<br>
-> adduser = add a new user, adduser newname<br>
-> passwd = change password<br>
-> vi = open and view a file (within vi use i to change text, esc, then :w to save changes.  Use :q to quit)<br>
-> scp = copy from one machine/server to another (ex. $ scp /source/path/image.jpg user@server:/destination/path) Note: when moving files onto a server, you'll typically need to copy to /tmp/ first then to the desired destination. 
+> vi = open and view a file (within vi use 'i' to change text, esc, then ':w' to save changes.  Use ':q' to quit)<br>
+> scp = copy from one machine/server to another (ex. '$ scp /source/path/image.jpg user@server:/destination/path)' Note: when moving files onto a server, you'll typically need to copy to /tmp/ first then to the desired destination. 
  
 **Step 1: Install Virtualenv**<br>
 Enter the following commands:<br> 
