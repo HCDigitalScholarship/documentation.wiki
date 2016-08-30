@@ -28,6 +28,10 @@ Common commands:
 > sudo = run a command that requires security privileges.
  
 **Step 1: Install Virtualenv**<br>
+Since this is our first interaction with the apt packaging system in this session, we should update our local package index before we begin so that we are using the most up-to-date information:
+
+`$ sudo apt-get update`<br>
+
 Enter the following commands:<br> 
 `$ sudo apt-get install python-virtualenv`<br>
 `$ cd`<br>
@@ -64,9 +68,7 @@ Common git commands:
 
 **Step x:Install Nginx**([source ](https://www.digitalocean.com/community/tutorials/how-to-install-nginx-on-ubuntu-14-04-lts)) 
 
-Since this is our first interaction with the apt packaging system in this session, we should update our local package index before we begin so that we are using the most up-to-date information. Afterwards, we will install nginx:
-
-`$ sudo apt-get update`<br>
+Begin by typing:
 `$ sudo apt-get install nginx`<br>
 
 You will probably be prompted for your user's password. Enter it to confirm that you wish to complete the installation. The appropriate software will be downloaded to your server and then automatically installed.
