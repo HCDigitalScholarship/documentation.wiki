@@ -25,12 +25,13 @@ Common commands:
 > mv = move a file<br>
 > vi = open and view a file (within vi use `i` to change text, esc, then `:w` to save changes.  Use `:q` to quit)<br>
 > scp = copy from one machine/server to another (ex. `$ scp /source/path/image.jpg user@server:/destination/path)` Note: when moving files onto a server, you'll typically need to copy to /tmp/ first then to the desired destination. 
+> sudo = run a command that requires security privileges.
  
 **Step 1: Install Virtualenv**<br>
 Enter the following commands:<br> 
 `$ sudo apt-get install python-virtualenv`<br>
 `$ cd`<br>
-`$ mkdir /usr/local/lib/python-virtualenv`<br>
+`$ sudo mkdir /usr/local/lib/python-virtualenv`<br>
 `$ cd /usr/local/lib/python-virtualenv`<br>
 `$ sudo virtualenv <project name>`<br>
 `$ cd <project name>`<br>
