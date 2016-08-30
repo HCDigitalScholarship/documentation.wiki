@@ -46,10 +46,9 @@ Note how the command line has changed to show that you are running in a virtual 
 **Step 2: Install Git and Clone Your Project**<br>
 
 `$ sudo apt-get install git`<br>
-`$ cd /usr/local/lib/python-virtualenv`<br>
 
 All of our projects live on [Github](https://github.com/HCDigitalScholarship).<br>
-Find the project that you're working on and click on the title.  This will open the repo. <br> Check the name of the branch and be sure that you're in the branch that you need.  Next, click on the "Clone or download" button.  A URL will appear.  Select and copy that address.
+Find the project that you're working on and click on the title.  This will open the repository ("repo"). <br> Check the name of the branch and be sure that you're in the branch that you need.  Next, click on the "Clone or download" button.  A URL will appear.  Select and copy that address.
 Back on the server:
 `$ cd`  go to the root directory
 `$ cd /srv/`this is the folder for data served by the server (/srv/www/, /srv/html, /var/www/ are also options).  
