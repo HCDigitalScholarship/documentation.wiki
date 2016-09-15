@@ -18,15 +18,15 @@ If you do not have a username on the server, one can be created by the DS librar
 And `$ sudo usermod -a -G sudo <username>` Use `control + D` to disconnect from SSH and return to your local machine. 
 
 Common commands: 
-> ls = list files in current directory<br> 
-> pwd = show current location<br>
-> locate = show the location of a file or directory<br>
-> cd = change directory <br>
-> mv = move a file<br>
-> vi = open and view a file (within vi use `i` to change text, esc, then `:w` to save changes.  Use `:q` to quit)<br>
-> scp = copy from one machine/server to another (ex. `$ scp /source/path/image.jpg user@server:/destination/path)` Note: when moving files onto a server, you'll typically need to copy to /tmp/ first then to the desired destination. 
-> sudo = run a command that requires security privileges.
- 
+- `ls` list files in current directory
+- `pwd` print the name of the current directory (stands for "print working directory")
+- `locate` show the location of a file or directory
+- `cd <directory-name>` change directory (you can supply a relative or absolute path)
+- `mv <file-path> <destination>` move a file
+- `vi <file-path>` open a file in the vi text editor (within vi press the `i` key to edit text, and `esc` then `:w` to save changes.  Use `:q` to quit)
+- `scp` copy from one machine/server to another (ex. `$ scp /source/path/image.jpg user@server:/destination/path)` Note: when moving files onto a server, you'll typically need to copy to /tmp/ first then to the desired destination. 
+- `sudo` run a command that requires security privileges.
+
 **Step 1: Install Virtualenv**<br>
 Since this is our first interaction with the apt packaging system in this session, we should update our local package index before we begin so that we are using the most up-to-date information:
 
@@ -37,11 +37,15 @@ Enter the following commands:<br>
 `$ cd`<br>
 `$ sudo mkdir /usr/local/lib/python-virtualenv`<br>
 `$ cd /usr/local/lib/python-virtualenv`<br>
+
+If you are using Python 3, make sure to specify the `--python=python3.X` flag (where X is the proper version number) in the following command. Otherwise, the virtual environment will be created with the default version of Python, which is typically Python 2.
+
 `$ sudo virtualenv <project name>`<br>
 `$ cd <project name>`<br>
 Now you can activate your virtual environment.
 `$ source bin/activate`<br>
-Note how the command line has changed to show that you are running in a virtual environment.  (bridge)ajanco@bridge:/usr/local/lib/python-virtualenv/bridge$
+Note how the command line has changed to show that you are running in a virtual environment.<br>
+`(bridge) ajanco@bridge:/usr/local/lib/python-virtualenv/bridge$`
 
 **Step 2: Install Git and Clone Your Project**<br>
 
