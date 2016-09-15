@@ -1,42 +1,41 @@
-In this tutorial, we will install all of the needed requirements for a LEMP stack (Linux, Nginx, MySQL, and PHP).  This will all take place on a virtual machine created for us by IITS.  They can be contacted at [Prodesk](mailto:prodesk@haverford.edu). In this tutorial we will: 
+In this tutorial, we will install all of the needed requirements for a LEMP stack (Linux, Nginx, MySQL, and PHP). This will all take place on a virtual machine created for us by IITS.  They can be contacted at [Prodesk](mailto:prodesk@haverford.edu). In this tutorial we will: 
 
-PART I:
-
+#### Part I
 1. Install Nginx
 2. Install mySQL
 3. Install PHP
 4. Install and configure uWsgi
-6. Install PHP
 
-PART II:
+#### Part II
+5. Install virtualenv
+6. Create an virtual environment for the project
+7. Install requirements in the virtualenv
+8. Step X: Install Git and Clone Your Project
 
-7. Install virtualenv
-8. Create an virtual environment for the project
-9. Install requirements in the virtualenv
-10. Step X: Install Git and Clone Your Project
+## Step 1: Connect to the Virtual Machine
+You can connect to the virtual machine using [SSH](https://en.wikipedia.org/wiki/Secure_Shell).
 
-Connect to the virtual machine:
-`$ ssh yourusername@virtualmachinename`
-If you do not have a username on the server, one can be created by the DS librarians using `$ adduser <username>`
-And `$ sudo usermod -a -G sudo <username>` Use `control + D` to disconnect from SSH and return to your local machine. 
+    $ ssh yourusername@virtualmachinename
 
-Common commands: 
+If you do not have a username on the server, one can be created by the DS librarians using `$ adduser <username>` and `$ sudo usermod -a -G sudo <username>` Use `control + D` to disconnect from SSH and return to your local machine. 
+
+### Common Unix commands
 - `ls` list files in current directory
 - `pwd` print the name of the current directory (stands for "print working directory")
 - `locate` show the location of a file or directory
 - `cd <directory-name>` change directory (you can supply a relative or absolute path)
 - `mv <file-path> <destination>` move a file
-- `vi <file-path>` open a file in the vi text editor (within vi press the `i` key to edit text, and `esc` then `:w` to save changes.  Use `:q` to quit)
-- `scp` copy from one machine/server to another (ex. `$ scp /source/path/image.jpg user@server:/destination/path)` Note: when moving files onto a server, you'll typically need to copy to /tmp/ first then to the desired destination. 
-- `sudo` run a command that requires security privileges.
+- `vi <file-path>` open a file in the vi text editor (within vi press the `i` key to edit text, and `esc` then `:w` to save changes.  Type `esc` then `:q` to quit)
+- `scp` copy from one machine/server to another (ex. `$ scp /source/path/image.jpg user@server:/destination/path)` Note: when moving files onto a server, you'll typically need to copy to /tmp/ first then to the desired destination.
+- `sudo <command>` run a command that requires security privileges.
 
-## Step 1: Install virtualenv
+## Step 2: Install virtualenv
 
 Since this is our first interaction with the apt packaging system in this session, we should update our local package index before we begin so that we are using the most up-to-date information:
 
-`$ sudo apt-get update`
+    $ sudo apt-get update
 
-Enter the following commands:
+Enter the following commands to install virtualenv:
 
     $ sudo apt-get install python-virtualenv
     $ cd
@@ -50,25 +49,23 @@ If you are using Python 3, make sure to specify the `--python=python3.X` flag (w
 
 Now you can activate your virtual environment with this command: `$ source bin/activate`
 
-Note how the command line has changed to show that you are running in a virtual environment.<br>
-`(bridge) ajanco@bridge:/usr/local/lib/python-virtualenv/bridge$`
+Note how the command line has changed to show that you are running in a virtual environment: `(bridge) ajanco@bridge:/usr/local/lib/python-virtualenv/bridge$`
 
-## Step 2: Install Git and Clone Your Project
+## Step 3: Install Git and Clone Your Project
+[Git](https://en.wikipedia.org/wiki/Git) is version-control software that is used to keep track of changes on collaborative projects. It allows you to save successive revisions of your work and then view them at a later time (for example, if you made a horrible mistake and just want to return to a working version), and it has strong support for multiple developers working on a single project. You can install Git like this:
 
     $ sudo apt-get install git
 
-All of our projects live on [Github](https://github.com/HCDigitalScholarship).
+All of our projects live on [Github](https://github.com/HCDigitalScholarship). Find the project that you're working on and click on the title.  This will open the repository (usually abbreviated as "repo"). Check the name of the branch and be sure that you're in the branch that you need.  Next, click on the "Clone or download" button.  A URL will appear.  Select and copy that address.
 
-Find the project that you're working on and click on the title.  This will open the repository ("repo").
+Now, switch to a terminal window open on the server and type in the commands below. You can also `cd` into `/srv/www/`, `/srv/html/`, or `/var/www/` if you'd like. Whatever you choose, Git is going to create a folder there with the name of the repo and its project files.
 
-Check the name of the branch and be sure that you're in the branch that you need.  Next, click on the "Clone or download" button.  A URL will appear.  Select and copy that address. Back on the server: `$ cd /srv/` this is the folder for data served by the server (/srv/www/, /srv/html, /var/www/ are also options).
+    $ cd /srv/
+    $ sudo git clone https://github.com/HCDigitalScholarship/project_name.git
 
-Whatever you choose, git is going to create a folder here with the name of the repo and its project files.
-`$ sudo git clone https://github.com/HCDigitalScholarship/project_name.git`<br> The URL comes from the "Clone or download" button on Github.
+The URL above comes from the "Clone or download" button on Github. You will then be prompted to enter your username and password.
 
-Enter your username and password from git.
-
-### Common git commands
+### Common Git commands
 - `$ git status` view the status of the current git repo
 - `$ git add <file-path>` add the file or directory to the git working index (e.g., after you've edited some files)
 - `$ git commit -m "<commit-message>"` commit the changes in the working index (that you added with the `git add` command). Think of this as a "save progress" command.
@@ -83,7 +80,7 @@ Enter your username and password from git.
 
     $ sudo pip install -r requirements.txt
 
-## Step x: Install Nginx ([source](https://www.digitalocean.com/community/tutorials/how-to-install-nginx-on-ubuntu-14-04-lts)) 
+## Step X: Install Nginx ([source](https://www.digitalocean.com/community/tutorials/how-to-install-nginx-on-ubuntu-14-04-lts)) 
 
 Begin by typing:
 
@@ -147,7 +144,7 @@ Copy this [file](https://github.com/HCDigitalScholarship/Documentation/blob/mast
         fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
         }
 
-This is the configuration file for a project called QI. You'll need to go through the file and change QI to your project name throughout the file.
+This is the configuration file for a project called QI. You'll need to go through the file and change QI to your project name throughout the file. Also make sure that the configuration file lists the correct version of Python for your project.
 
 Now restart Nginx with the new settings:
 
