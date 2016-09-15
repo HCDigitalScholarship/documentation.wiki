@@ -1,16 +1,19 @@
 In this tutorial, we will install all of the needed requirements for a LEMP stack (Linux, Nginx, MySQL, and PHP).  This will all take place on a virtual machine created for us by IITS.  They can be contacted at [Prodesk](mailto:prodesk@haverford.edu). In this tutorial we will: 
-<br>
-PART I:<br>
-1) Install Nginx<br>
-2) Install mySQL<br>
-3) Install PHP <br>
-4) Install and configure uWsgi<br>
-6) Install PHP <br>
-PART II:<br>
-7) Install virtualenv<br>
-8) Create an virtual environment for the project<br>
-9) Install requirements in the virtualenv<br>
-10) Step X: Install Git and Clone Your Project<br>
+
+PART I:
+
+1. Install Nginx
+2. Install mySQL
+3. Install PHP
+4. Install and configure uWsgi
+6. Install PHP
+
+PART II:
+
+7. Install virtualenv
+8. Create an virtual environment for the project
+9. Install requirements in the virtualenv
+10. Step X: Install Git and Clone Your Project
 
 Connect to the virtual machine:
 `$ ssh yourusername@virtualmachinename`
@@ -27,67 +30,79 @@ Common commands:
 - `scp` copy from one machine/server to another (ex. `$ scp /source/path/image.jpg user@server:/destination/path)` Note: when moving files onto a server, you'll typically need to copy to /tmp/ first then to the desired destination. 
 - `sudo` run a command that requires security privileges.
 
-**Step 1: Install Virtualenv**<br>
+## Step 1: Install virtualenv
+
 Since this is our first interaction with the apt packaging system in this session, we should update our local package index before we begin so that we are using the most up-to-date information:
 
-`$ sudo apt-get update`<br>
+`$ sudo apt-get update`
 
-Enter the following commands:<br> 
-`$ sudo apt-get install python-virtualenv`<br>
-`$ cd`<br>
-`$ sudo mkdir /usr/local/lib/python-virtualenv`<br>
-`$ cd /usr/local/lib/python-virtualenv`<br>
+Enter the following commands:
+
+    $ sudo apt-get install python-virtualenv
+    $ cd
+    $ sudo mkdir /usr/local/lib/python-virtualenv
+    $ cd /usr/local/lib/python-virtualenv
 
 If you are using Python 3, make sure to specify the `--python=python3.X` flag (where X is the proper version number) in the following command. Otherwise, the virtual environment will be created with the default version of Python, which is typically Python 2.
 
-`$ sudo virtualenv <project name>`<br>
-`$ cd <project name>`<br>
-Now you can activate your virtual environment.
-`$ source bin/activate`<br>
+    $ sudo virtualenv <project name>
+    $ cd <project name>
+
+Now you can activate your virtual environment with this command: `$ source bin/activate`
+
 Note how the command line has changed to show that you are running in a virtual environment.<br>
 `(bridge) ajanco@bridge:/usr/local/lib/python-virtualenv/bridge$`
 
-**Step 2: Install Git and Clone Your Project**<br>
+## Step 2: Install Git and Clone Your Project
 
-`$ sudo apt-get install git`<br>
+    $ sudo apt-get install git
 
-All of our projects live on [Github](https://github.com/HCDigitalScholarship).<br>
-Find the project that you're working on and click on the title.  This will open the repository ("repo"). <br> Check the name of the branch and be sure that you're in the branch that you need.  Next, click on the "Clone or download" button.  A URL will appear.  Select and copy that address.
-Back on the server:
-`$ cd`  go to the root directory
-`$ cd /srv/`this is the folder for data served by the server (/srv/www/, /srv/html, /var/www/ are also options).  
+All of our projects live on [Github](https://github.com/HCDigitalScholarship).
+
+Find the project that you're working on and click on the title.  This will open the repository ("repo").
+
+Check the name of the branch and be sure that you're in the branch that you need.  Next, click on the "Clone or download" button.  A URL will appear.  Select and copy that address. Back on the server: `$ cd /srv/` this is the folder for data served by the server (/srv/www/, /srv/html, /var/www/ are also options).
+
 Whatever you choose, git is going to create a folder here with the name of the repo and its project files.
-`$ sudo git clone https://github.com/HCDigitalScholarship/project_name.git`<br> The URL comes from the "Clone or download" button on Github. <br>
-Enter your username and password from git. 
+`$ sudo git clone https://github.com/HCDigitalScholarship/project_name.git`<br> The URL comes from the "Clone or download" button on Github.
 
-Common git commands:
-> `$ git checkout <branch>` changes between branches
-> `$ git freeze`
->`$ git stash`
-[add init, push, pull and other stuff]
+Enter your username and password from git.
 
-**Step X: Install Project Requirements**<br>
-`$ sudo pip install -r requirements.txt`<br>
+### Common git commands
+- `$ git status` view the status of the current git repo
+- `$ git add <file-path>` add the file or directory to the git working index (e.g., after you've edited some files)
+- `$ git commit -m "<commit-message>"` commit the changes in the working index (that you added with the `git add` command). Think of this as a "save progress" command.
+- `$ git log` view metadata about previous commits
+- `$ git checkout -b <branch>` create a new branch and switch to it
+- `$ git checkout <branch>` switch to an already-existing branch
+- `$ git checkout <commit-hash>` look at another commit (a previous "save"). The commit hash can be found with the `git log` command.
+- `$ git freeze`
+- `$ git stash`
 
-**Step x:Install Nginx**([source ](https://www.digitalocean.com/community/tutorials/how-to-install-nginx-on-ubuntu-14-04-lts)) 
+## Step X: Install Project Requirements
+
+    $ sudo pip install -r requirements.txt
+
+## Step x: Install Nginx ([source](https://www.digitalocean.com/community/tutorials/how-to-install-nginx-on-ubuntu-14-04-lts)) 
 
 Begin by typing:
-`$ sudo apt-get install nginx`<br>
+
+    $ sudo apt-get install nginx
 
 You will probably be prompted for your user's password. Enter it to confirm that you wish to complete the installation. The appropriate software will be downloaded to your server and then automatically installed.
 
-At this point, try visiting the IP or domain of your project.  You should see the Nginx welcome screen.  Congratulations!
-To start nginx, you can also enter `$ sudo /etc/init.d/nginx start`
+At this point, try visiting the IP or domain of your project. You should see the Nginx welcome screen.  Congratulations! To start nginx, you can also enter `$ sudo /etc/init.d/nginx start`
 
-_**Configure nginx**_
+### Configure nginx
 Open up the default virtual host file.
 
-`$ sudo vi /etc/nginx/sites-available/default`<br>
+    $ sudo vi /etc/nginx/sites-available/default
 
 Select all and delete (actually move to buffer)
-`:%d`<br>
 
-Copy this [file ](https://github.com/HCDigitalScholarship/Documentation/blob/master/QI).  Then press `i` and paste (command-v).  
+    :%d
+
+Copy this [file](https://github.com/HCDigitalScholarship/Documentation/blob/master/QI). Then press `i` and paste (command-v).  
 
       server {
     listen 80;
@@ -132,37 +147,34 @@ Copy this [file ](https://github.com/HCDigitalScholarship/Documentation/blob/mas
         fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
         }
 
-}
-
-
-This is the configuration file for a project called QI.  You'll need to go through the file and change QI to your project name throughout the file. 
+This is the configuration file for a project called QI. You'll need to go through the file and change QI to your project name throughout the file.
 
 Now restart Nginx with the new settings:
-`$ sudo service nginx restart`
 
-Here's something very cool.  From the commandline you can run `nginx -c /etc/nginx/nginx.conf -t` to have nginx check your configuration for errors.
+    $ sudo service nginx restart
 
-Pay attention to the status message on the right [Ok] is great, [fail] means that the settings are yet correct.  You can check the error logs by typing: 
-`$ tail 
+Here's something very cool.  From the command line you can run `nginx -c /etc/nginx/nginx.conf -t` to have nginx check your configuration for errors.
 
+Pay attention to the status message on the right [Ok] is great, [fail] means that the settings are yet correct.  You can check the error logs by typing:
 
+    $ tail
 
-**Step 4: Install MySQL ([source](https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-ubuntu))**<br>
+## Step 4: Install MySQL ([source](https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-ubuntu))
 
-MySQL is a powerful database management system used for organizing and retrieving data
+MySQL is a powerful database management system used for organizing and retrieving data. To install MySQL, open terminal and type in these commands:
 
-To install MySQL, open terminal and type in these commands:
-
-`sudo apt-get install mysql-server php5-mysql`<br>
+    sudo apt-get install mysql-server php5-mysql
 
 During the installation, MySQL will ask you to set a root password. If you miss the chance to set the password while the program is installing, it is very easy to set the password later from within the MySQL shell.
 
 Once you have installed MySQL, we should activate it with this command:
 
-`sudo mysql_install_db`<br>
+    sudo mysql_install_db
+
 Finish up by running the MySQL set up script:
 
-`sudo /usr/bin/mysql_secure_installation`<br>
+    sudo /usr/bin/mysql_secure_installation
+
 The prompt will ask you for your current root password.
 
 Type it in.
@@ -208,28 +220,29 @@ Reload privilege tables now? [Y/n] y
 Cleaning up...
 Once you're done with that you can finish up by installing PHP.
 
-**Step 5: Install PHP**
+## Step 5: Install PHP
 PHP is an open source web scripting language that is widely use to build dynamic webpages.  You only need to install PHP if you're using Omeka, Drupal or another PHP-bases content management system. Otherwise, there's no need and you can skip to the next step. 
 
 To install PHP, open terminal and type in this command.
 
-`$ sudo apt-get install php5-fpm`<br>
+    $ sudo apt-get install php5-fpm
 
 Next, we need to make one small change in the php configuration. Open up php.ini:
 
-`$ sudo nano /etc/php5/fpm/php.ini`<br>
+    $ sudo nano /etc/php5/fpm/php.ini
 
 Find the line, cgi.fix_pathinfo=1, and change the 1 to 0.  
  
-`cgi.fix_pathinfo=0`<br>
+    cgi.fix_pathinfo=0
 
 Now press ctrl-O to save the change and ctrl-X to exit the viewer.
 
-If this number is kept as 1, the php interpreter will do its best to process the file that is as near to the requested file as possible. This is a possible security risk. If this number is set to 0, conversely, the interpreter will only process the exact file path—a much safer alternative. 
+If this number is kept as 1, the PHP interpreter will do its best to process the file that is as near to the requested file as possible. This is a possible security risk. If this number is set to 0, conversely, the interpreter will only process the exact file path—a much safer alternative. 
 
 [This next step may be optional, it was already set when I tried it]
 We need to make another small change in the php5-fpm configuration. Open up www.conf:
-`$ sudo nano /etc/php5/fpm/pool.d/www.conf`<br>
+
+    $ sudo nano /etc/php5/fpm/pool.d/www.conf
 
 Find the line, listen = 127.0.0.1:9000, and change the 127.0.0.1:9000 to /var/run/php5-fpm.sock.
 `listen = /var/run/php5-fpm.sock`
@@ -237,10 +250,10 @@ Save and Exit.
 
 Restart php-fpm:
 
-`sudo service php5-fpm restart`
+    sudo service php5-fpm restart
 
+## Step X: Set STATIC_ROOT and collectstatic
 
-**Step X: Set STATIC_ROOT and collectstatic**<br>
+## Step X: Install uWsgi
 
-**Step X: Install uWsgi**<br>
-`$ pip install uwsgi`<br>
+    $ pip install uwsgi
