@@ -12,7 +12,7 @@ Start by visiting the [Omeka download page](https://omeka.org/download/). <br>
 Copy the address of the newest version by right clicking on the Download Omeka button and "Copy Link Address."<br>
 Back in the terminal:<br> `$ sudo wget http://omeka.org/files/omeka-2.4.1.zip` (where http://omeka.org... is the link address).<br>
 `$ sudo unzip omeka-2.4.1.zip`<br>
-A little house cleaning, delete the zip:
+A little house cleaning, delete the zip:<br>
 `$ sudo rm omeka-2.4.1.zip`<br>
 
 ~Change ownership to www-data~
