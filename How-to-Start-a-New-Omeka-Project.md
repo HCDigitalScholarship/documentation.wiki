@@ -11,7 +11,7 @@ Make a new directory for the project:<br>
 Start by visiting the [Omeka download page](https://omeka.org/download/). <br>
 Copy the address of the newest version by right clicking on the Download Omeka button and "Copy Link Address."<br>
 Back in the terminal:<br> `$ wget http://omeka.org/files/omeka-2.4.1.zip` (where http://omeka.org... is the link address).<br>
-Now `sudo unzip omeka.zip` (where omeka.zip is the name of the file that you've downloaded). <br>
+`$ sudo unzip omeka-2.4.1.zip`<br>
 
 ~Change ownership to www-data~
 `sudo chown -R www-data:www-data omeka_project_name/`
