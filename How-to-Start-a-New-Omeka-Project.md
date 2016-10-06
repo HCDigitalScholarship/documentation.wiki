@@ -5,13 +5,13 @@ Log in to the ds-omeka server:<br>
 Change to the directory for projects:<br>
 `$ cd /var/www/html`<br>
 Make a new directory for the project:<br>
-`$ mkdir project_name`<br>
+`$ sudo mkdir project_name`<br>
 
-~Get the file~
-Start by visiting the [Omeka download page](https://omeka.org/download/). 
-Copy the address of the newest version by right clicking on the Download Omeka button and "Copy Link Address."
-Back in the terminal, type `$ wget http://omeka.org/files/omeka-2.4.1.zip` (where http://omeka.org... is the link address).
-`sudo unzip omeka.zip` (where omeka.zip is the name of the file that you've downloaded). 
+~Get the file~<br>
+Start by visiting the [Omeka download page](https://omeka.org/download/). <br>
+Copy the address of the newest version by right clicking on the Download Omeka button and "Copy Link Address."<br>
+Back in the terminal:<br> `$ wget http://omeka.org/files/omeka-2.4.1.zip` (where http://omeka.org... is the link address).<br>
+Now `sudo unzip omeka.zip` (where omeka.zip is the name of the file that you've downloaded). <br>
 
 ~Change ownership to www-data~
 `sudo chown -R www-data:www-data omeka_project_name/`
