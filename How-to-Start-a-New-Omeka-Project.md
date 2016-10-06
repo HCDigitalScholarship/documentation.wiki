@@ -1,4 +1,12 @@
-# Step 1 - Install Omeka
+## Step 1 - Install Omeka
+
+Log in to the ds-omeka server:<br>
+`$ ssh user@ds-omeka`<br>
+Change to the directory for projects:<br>
+`$ cd /var/www/html`<br>
+Make a new directory for the project:<br>
+`$ mkdir project_name`<br>
+
 ~Get the file~
 Start by visiting the [Omeka download page](https://omeka.org/download/). 
 Copy the address of the newest version by right clicking on the Download Omeka button and "Copy Link Address."
