@@ -16,6 +16,7 @@ A little house cleaning, delete the zip:<br>
 `$ sudo rm omeka-2.4.1.zip`<br>
 
 ~Change ownership to www-data~
+If you enter `ls -al` you'll see that the Omeka directory permissions<br>
 `sudo chown -R www-data:www-data omeka_project_name/`
 To check that the change has been made `ls -al`
 
